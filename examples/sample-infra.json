@@ -1,5 +1,55 @@
 [
-  { "id": "prod-app-1", "type": "compute", "monthlyCost": 1200, "utilization": 28 },
-  { "id": "analytics-rds", "type": "database", "monthlyCost": 1800, "utilization": 43 },
-  { "id": "asset-storage", "type": "storage", "monthlyCost": 300, "utilization": 75 }
+  {
+    "id": "prod-app-1",
+    "type": "compute",
+    "provider": "aws",
+    "monthlyCost": 1200,
+    "utilization": 28,
+    "purchaseModel": "on-demand",
+    "environment": "prod"
+  },
+  {
+    "id": "batch-worker-2",
+    "type": "compute",
+    "provider": "aws",
+    "monthlyCost": 980,
+    "utilization": 36,
+    "purchaseModel": "on-demand",
+    "environment": "staging"
+  },
+  {
+    "id": "analytics-rds",
+    "type": "database",
+    "provider": "aws",
+    "monthlyCost": 1800,
+    "utilization": 43,
+    "backupRetentionDays": 30,
+    "multiAz": true,
+    "engine": "postgres"
+  },
+  {
+    "id": "asset-storage",
+    "type": "storage",
+    "provider": "aws",
+    "monthlyCost": 300,
+    "utilization": 32,
+    "storageClass": "hot",
+    "idleDays": 12
+  },
+  {
+    "id": "archive-snapshots",
+    "type": "storage",
+    "provider": "aws",
+    "monthlyCost": 440,
+    "utilization": 8,
+    "storageClass": "hot",
+    "idleDays": 67
+  },
+  {
+    "id": "public-egress",
+    "type": "network",
+    "provider": "azure",
+    "monthlyCost": 760,
+    "monthlyTransferGb": 3100
+  }
 ]
