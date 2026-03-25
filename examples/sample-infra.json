@@ -1,0 +1,5 @@
+[
+  { "id": "prod-app-1", "type": "compute", "monthlyCost": 1200, "utilization": 28 },
+  { "id": "analytics-rds", "type": "database", "monthlyCost": 1800, "utilization": 43 },
+  { "id": "asset-storage", "type": "storage", "monthlyCost": 300, "utilization": 75 }
+]
